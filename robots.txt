@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://abarnaanbazhagan2727.github.io/AgentNest/sitemap.xml
